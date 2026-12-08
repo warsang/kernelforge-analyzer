@@ -185,10 +185,12 @@ test("globals cost zero extra WebAssembly.Memory constructions (setGlobal regres
   globalThis.WebAssembly = new Proxy(WebAssembly, {
     get(target, prop, receiver) {
       if (prop === "Memory") {
-        return function CountingMemory(...args) {
-          count.n++;
-          return new RealMemory(...args);
-        };
+        return new Proxy(RealMemory, {
+          construct(target, args) {
+            count.n++;
+            return Reflect.construct(target, args);
+          },
+        });
       }
       return Reflect.get(target, prop, receiver);
     },
