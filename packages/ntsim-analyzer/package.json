@@ -1,6 +1,7 @@
 {
   "name": "@kernelforge/ntsim-analyzer",
   "version": "0.1.6",
+  "homepage": "https://cyber.merovea.tech",
   "private": false,
   "type": "module",
   "description": "Run-any-driver analysis harness over ntsim: upload .sys -> map -> DriverEntry -> IOCTLs -> report",

@@ -105,3 +105,6 @@ npm test        # node --test packages/*/test/*.test.mjs
 ```
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the monorepo/split workflow.
+
+By the author of [Merovea Cyber](https://cyber.merovea.tech) — automated
+penetration testing with proof.
